@@ -1,0 +1,123 @@
+# Copy this file to config/profile.yaml and fill in your details.
+# config/profile.yaml is gitignored — never commit it.
+
+personal:
+  name: Your Name
+  email: you@example.com
+  phone: "+1 555-555-5555"        # optional
+  linkedin: https://linkedin.com/in/yourhandle  # optional
+  github: https://github.com/yourhandle         # optional
+  website: https://yoursite.com                 # optional
+
+target_roles:
+  # Job titles to search for (each becomes a separate scrape query)
+  titles:
+    - Senior Product Manager
+    - AI Product Manager
+    - Head of Product
+    - Director of Product
+
+  keywords:
+    # Required keywords — must appear in description for a high score
+    required:
+      - product manager
+      - roadmap
+      - AI
+      - machine learning
+    # Preferred keywords — boost score when present
+    preferred:
+      - LLM
+      - EdTech
+      - growth
+      - SQL
+      - analytics
+      - B2C
+    # Excluded keywords — listing scores zero if any appear
+    excluded:
+      - crypto
+      - blockchain
+      - NFT
+
+  # Industry signals to look for in listings
+  industries:
+    - EdTech
+    - AI
+    - SaaS
+    - B2C
+    - HealthTech
+
+  # Seniority levels to match (title signals)
+  seniority:
+    - senior
+    - lead
+    - principal
+    - director
+    - head of
+    - staff
+
+  location: remote   # Used as the location search param
+  min_score: 65      # Minimum score to generate a draft
+
+target_companies:
+  preferred:
+    - Coursera
+    - OpenAI
+    - Anthropic
+    - Khan Academy
+    - Duolingo
+  excluded:
+    - Bad Corp
+    - MLM Inc
+
+# Scoring weights — must sum to 100
+scoring_weights:
+  title_match: 30
+  keyword_match: 25
+  industry_match: 20
+  seniority_match: 15
+  preferred_company: 10
+
+resume:
+  summary: >
+    Senior Product Manager with 6+ years building AI-powered consumer products
+    at the intersection of machine learning and user experience. Track record of
+    shipping 0-to-1 features, growing engagement metrics, and leading
+    cross-functional teams from ideation to launch.
+
+  experience:
+    - company: Previous Company
+      title: Senior Product Manager
+      dates: "2021 – 2024"
+      bullets:
+        - Led end-to-end roadmap for AI recommendation engine, increasing engagement 35% YoY
+        - Defined and shipped LLM-powered search feature used by 2M+ users
+        - Managed cross-functional team of 12 (eng, design, data science)
+
+    - company: Earlier Company
+      title: Product Manager
+      dates: "2018 – 2021"
+      bullets:
+        - Owned B2C mobile product from 50K to 500K MAU
+        - Ran 40+ A/B experiments, driving 18% improvement in activation rate
+        - Partnered with data science to build user segmentation model
+
+  education:
+    - "B.S. Computer Science, University Name, 2018"
+
+  skills:
+    Product:
+      - Product Strategy
+      - Roadmapping
+      - A/B Testing
+      - User Research
+      - OKRs
+    Technical:
+      - SQL
+      - Python
+      - LLMs / Prompt Engineering
+      - Data Analysis
+      - Figma
+    Soft Skills:
+      - Cross-functional Leadership
+      - Stakeholder Management
+      - Technical Communication

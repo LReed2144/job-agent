@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a1b2c3d4e5f6a7b8",
+    "site": "linkedin",
+    "job_url": "https://linkedin.com/jobs/view/123456789",
+    "title": "Senior AI Product Manager",
+    "company": "Coursera",
+    "location": "Remote",
+    "date_posted": "2024-01-15",
+    "is_remote": true,
+    "description": "We are seeking a Senior Product Manager to lead AI-powered adaptive learning features on our EdTech platform. You will own the roadmap for our LLM integration and work closely with engineering, data science, and design teams.\n\nRequirements:\n- 5+ years product management experience\n- Experience with AI/ML products in production\n- Strong analytical skills with SQL and data analysis\n- EdTech or B2C product experience preferred\n- Cross-functional leadership skills\n- Startup mindset and bias for action",
+    "job_type": "full_time",
+    "min_salary": 160000.0,
+    "max_salary": 210000.0,
+    "scraped_at": "2024-01-15T10:00:00"
+  },
+  {
+    "id": "b2c3d4e5f6a7b8c9",
+    "site": "indeed",
+    "job_url": "https://indeed.com/viewjob?jk=b2c3d4e5",
+    "title": "Junior Product Manager",
+    "company": "Generic Corp",
+    "location": "New York, NY",
+    "date_posted": "2024-01-14",
+    "is_remote": false,
+    "description": "Entry-level product manager position. This associate PM role is ideal for new graduates. No prior experience required. We will train the right candidate.",
+    "job_type": "full_time",
+    "min_salary": 60000.0,
+    "max_salary": 80000.0,
+    "scraped_at": "2024-01-15T10:00:00"
+  },
+  {
+    "id": "c3d4e5f6a7b8c9d0",
+    "site": "glassdoor",
+    "job_url": "https://glassdoor.com/job-listing/999123",
+    "title": "Product Manager, Growth",
+    "company": "PreferredCo",
+    "location": "San Francisco, CA",
+    "date_posted": "2024-01-13",
+    "is_remote": true,
+    "description": "Product Manager for our Growth team. Drive user acquisition and activation through experimentation and data-driven product development. Experience with SQL, A/B testing, and growth metrics required. Machine learning or AI background a plus. Cross-functional leadership with engineering and data science teams.",
+    "job_type": "full_time",
+    "min_salary": 140000.0,
+    "max_salary": 180000.0,
+    "scraped_at": "2024-01-15T10:00:00"
+  }
+]

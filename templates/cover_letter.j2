@@ -1,0 +1,33 @@
+Write a compelling 3-paragraph cover letter for the following job application.
+
+**Position:** {{ listing.title }}
+**Company:** {{ listing.company }}
+**Location:** {{ listing.location or "Remote" }}
+
+**Job Description:**
+{{ (listing.description or "No description provided.")[:3000] }}
+
+**Applicant:**
+Name: {{ profile.personal.name }}
+Email: {{ profile.personal.email }}
+{% if profile.personal.linkedin %}LinkedIn: {{ profile.personal.linkedin }}{% endif %}
+
+**Work History:**
+{% for exp in profile.resume.experience[:3] %}
+{{ exp.title }} at {{ exp.company }} ({{ exp.dates }})
+{% for bullet in exp.bullets[:3] %}
+  - {{ bullet }}
+{% endfor %}
+{% endfor %}
+
+**Skills:**
+{% for category, skills in profile.resume.skills.items() %}
+{{ category }}: {{ skills | join(", ") }}
+{% endfor %}
+
+Write a 3-paragraph cover letter using this structure:
+1. **Hook** — Specific enthusiasm for this company and role. Reference something concrete about the company or role from the job description. Do not start with "I am excited to apply."
+2. **Proof** — 2–3 specific, metric-backed achievements from the applicant's history that directly address the role's requirements.
+3. **Close** — Concise expression of fit and genuine enthusiasm, with a confident call to action.
+
+Output only the cover letter body text. No salutation line ("Dear Hiring Manager"), no subject line, no signature block. Those will be added separately. Write in first person.

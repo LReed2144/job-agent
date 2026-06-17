@@ -1,0 +1,27 @@
+Rewrite the following resume summary to be tailored for a specific job application.
+
+**Target Role:** {{ listing.title }}
+**Target Company:** {{ listing.company }}
+
+**Job Description (excerpt):**
+{{ (listing.description or "No description provided.")[:2000] }}
+
+**Current Resume Summary:**
+{{ profile.resume.summary }}
+
+**Key Skills:**
+{% for category, skills in profile.resume.skills.items() %}
+{{ category }}: {{ skills | join(", ") }}
+{% endfor %}
+
+**Most Recent Role:** {{ profile.resume.experience[0].title if profile.resume.experience else "N/A" }} at {{ profile.resume.experience[0].company if profile.resume.experience else "N/A" }}
+
+Rewrite the summary to be specifically tailored to this role. Requirements:
+- Exactly 3 sentences
+- Use language and terminology from the job description
+- Lead with the most relevant experience for this role
+- Include 1–2 specific skills or technologies that appear in the job description
+- Written in third person (no "I")
+- Professional and direct — no buzzword filler
+
+Output only the 3-sentence summary. No labels, no preamble.
